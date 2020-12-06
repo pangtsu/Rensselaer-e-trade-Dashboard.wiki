@@ -15,5 +15,5 @@ As a student at RPI,
 - I want to be able to filter my search results based on time range, price, and category.
 
 ## Overall Stack:
-Frontend: React, Webpack, Babel
-Backend: Nodejs, Express, PostgreSQL
+- Frontend: React, Webpack, Babel
+- Backend: Nodejs, Express, PostgreSQL
